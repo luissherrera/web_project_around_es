@@ -4,6 +4,10 @@
 
 Página web interactiva donde el usuario puede editar su perfil y gestionar una galería de fotos de lugares de Estados Unidos. Es el Proyecto 8 del bootcamp de desarrollo web de TripleTen.
 
+## Ver en línea
+
+https://luissherrera.github.io/web_project_around_es/
+
 ## Funcionalidad
 
 - Las tarjetas iniciales se generan con JavaScript a partir de un `<template>` HTML y del array `initialCards`.
